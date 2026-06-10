@@ -1,0 +1,5 @@
+---
+'epsilon': patch
+---
+
+bump dependencies

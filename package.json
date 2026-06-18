@@ -46,7 +46,7 @@
 		"@sveltejs/kit": "^2.5.20",
 		"@sveltejs/vite-plugin-svelte": "^3.1.1",
 		"@tailwindcss/typography": "^0.5.14",
-		"@tauri-apps/cli": "^1.6.0",
+		"@tauri-apps/cli": "^2.11.2",
 		"@types/bun": "^1.1.6",
 		"@types/eslint": "^9.6.0",
 		"autoprefixer": "^10.4.20",
